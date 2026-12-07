@@ -1,6 +1,6 @@
 # Anthony David
 
-**Full-Stack Engineer — Python, TypeScript/React.**
+**AI Native/Full-Stack Engineer — Python, TypeScript/React.**
 
 I build production products end to end: Python services (FastAPI, Flask, SQLAlchemy), React and TypeScript frontends, and the infrastructure that keeps them running — PostgreSQL, Redis, Docker, Kubernetes, OIDC and RBAC.
 
